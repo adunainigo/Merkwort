@@ -1,58 +1,149 @@
+<div align="center">
+
+<img src="icons/icon-512.png" alt="Logo de Vokabeln" width="128" height="128">
+
 # Vokabeln
 
-App para aprender vocabulario de alemán en el iPhone, sin App Store. Es una PWA: archivos estáticos (HTML, CSS y JavaScript sin compilar) que se alojan gratis en GitHub Pages y se instalan desde Safari. No hay servidor ni nube: **todos los datos viven en el teléfono** (IndexedDB) y la app funciona sin conexión.
+**Vocabulario de alemán con repetición espaciada, en tu móvil y sin conexión.**
 
-- Interfaz en español, contenido en alemán.
-- Incluye `data/vokabeln.json` (1247 palabras, nivel A2.2, lecciones 1–12 y verbos irregulares), que se carga solo la primera vez.
-- Repetición espaciada con FSRS-5, historial completo de respuestas, nueve modos de juego (incluidos sinónimos y antónimos), estadísticas, XP, racha y retos semanales.
-- Vocabulario clasificado por nivel (A2.2, B1.1…) y en 11 temas generales.
+[![Abrir la app](https://img.shields.io/badge/Abrir_la_app-6c4cf1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://adunainigo.github.io/Merkwort/)
 
-## 1. Subir la app a GitHub Pages
+![PWA](https://img.shields.io/badge/PWA-instalable-6c4cf1)
+![Algoritmo](https://img.shields.io/badge/algoritmo-FSRS--5-b45cf6)
+![Sin dependencias](https://img.shields.io/badge/dependencias-0-success)
+![Offline](https://img.shields.io/badge/funciona-sin_conexi%C3%B3n-informational)
+![Idioma](https://img.shields.io/badge/interfaz-espa%C3%B1ol-f06aa6)
 
-1. Entra en [github.com](https://github.com) y crea un repositorio nuevo (botón **New**). Ponle un nombre, por ejemplo `vokabeln`, y márcalo como **Public** (GitHub Pages gratis solo funciona con repositorios públicos).
-2. Sube todos los archivos de esta carpeta tal cual, respetando las subcarpetas (`css/`, `js/`, `icons/`, `data/`…). Desde la web: **Add file → Upload files**, arrastra todo y pulsa **Commit changes**. Desde el ordenador:
-   ```bash
-   git remote add origin https://github.com/TU_USUARIO/vokabeln.git
-   ```
-   ```bash
-   git push -u origin main
-   ```
-3. En el repositorio, ve a **Settings → Pages**. En *Build and deployment* elige **Source: Deploy from a branch**, rama **main**, carpeta **/ (root)** y pulsa **Save**.
-4. Espera uno o dos minutos. La app estará en `https://TU_USUARIO.github.io/vokabeln/`.
+</div>
 
-No hay paso de compilación: lo que subes es lo que se sirve. Todas las rutas son relativas, así que funciona en cualquier subdirectorio.
+---
 
-## 2. Instalarla en el iPhone
+Vokabeln es una aplicación web progresiva (PWA) para aprender vocabulario de alemán. La desarrollé para preparar mis cursos de alemán (A2.2 → B1.1) con un objetivo concreto: estudiar cada día **exactamente lo que estoy a punto de olvidar**, y nada más.
 
-1. Abre la dirección de la app en **Safari** (tiene que ser Safari).
-2. Pulsa el botón **Compartir** (el cuadrado con la flecha hacia arriba).
-3. Elige **Añadir a pantalla de inicio** y confirma.
-4. Abre la app desde el icono nuevo. La primera vez carga el vocabulario; a partir de ahí funciona sin conexión.
+Se instala desde el navegador como una app más, sin pasar por la App Store, y funciona sin conexión. No hay servidor ni cuentas: **todos los datos se guardan en el propio dispositivo**.
 
-Importante: la app instalada guarda sus datos por separado de Safari. Usa siempre el icono de la pantalla de inicio y **exporta una copia de seguridad de vez en cuando** (Ajustes → Exportar copia). Si borras el icono, iOS borra también los datos.
+## Índice
 
-## 3. Publicar una actualización
+- [Características](#características)
+- [Empezar a usarla](#empezar-a-usarla)
+- [Cómo funciona el aprendizaje](#cómo-funciona-el-aprendizaje)
+- [Vocabulario incluido](#vocabulario-incluido)
+- [Importar vocabulario propio](#importar-vocabulario-propio)
+- [Arquitectura](#arquitectura)
+- [Desarrollo](#desarrollo)
+- [Despliegue y actualizaciones](#despliegue-y-actualizaciones)
 
-La app guarda todos sus archivos en una caché del teléfono, así que tras cambiar algo hay que avisarle de que hay versión nueva:
+## Características
 
-1. Haz los cambios que quieras en los archivos.
-2. Abre `sw.js` y **sube el número de versión de la caché**: `const CACHE = 'vokabeln-v1';` → `'vokabeln-v2'`, y así sucesivamente.
-3. Si has añadido archivos nuevos (por ejemplo otro `.js`), añádelos también a la lista `ARCHIVOS` de `sw.js`.
-4. Sube los cambios a GitHub (rama `main`).
-5. La próxima vez que abras la app aparecerá el aviso **"Hay una actualización, toca para recargar"**. Al tocarlo se activa la versión nueva y se borra la caché anterior. Tus datos no se tocan.
+- 🧠 **Repetición espaciada con FSRS-5**, el algoritmo que usa Anki, aplicado por separado a cada habilidad: reconocer la palabra, escribirla, su artículo y, en los verbos irregulares, sus formas.
+- 🎯 **Calificación automática**: la app deduce lo bien que sabías la palabra por tu acierto y tu tiempo de respuesta, sin que tengas que puntuarte.
+- 🎮 **Nueve modos de juego**: Tarjetas, Test, Escribir, Der · Die · Das, Contrarreloj, Agrupa sinónimos, Une antónimos, Verbos irregulares y Refuerzo.
+- ⚠️ **Detección de puntos débiles**: palabras problemáticas, parejas de palabras que confundes y artículos que más fallas.
+- 🗂️ **Organización por nivel, lección, tema y etiqueta**, con filtros en todos los modos de juego.
+- 📈 **Estadísticas y motivación**: historial completo, XP, racha diaria, medallas y retos semanales.
+- 📴 **Offline y privada**: funciona sin conexión y los datos nunca salen del dispositivo.
+- 💾 **Copias de seguridad** exportables, y copias automáticas antes de cualquier migración de datos.
 
-Si no subes el número de versión, el teléfono seguirá usando los archivos antiguos.
+## Empezar a usarla
 
-**Vocabulario nuevo que se carga solo.** Para que una actualización traiga palabras nuevas (por ejemplo, el vocabulario de una evaluación), sube el archivo a `data/`, añade su ruta a `PAQUETES` en `js/import.js` y a `ARCHIVOS` en `sw.js`, y sube `CACHE`. Al recargar, la app lo importa una sola vez: añade las palabras nuevas y, en las que ya tenías, conserva el progreso (y en las editadas a mano solo suma las etiquetas). Ahora mismo incluye `data/B1.1_1.json` (etiqueta `B1.1_1`).
+La app está publicada en **https://adunainigo.github.io/Merkwort/**.
 
-## 4. Formato JSON de importación
+**iPhone (Safari)**
+1. Abre el enlace en **Safari**. Desde otros navegadores o desde WhatsApp no se puede instalar.
+2. Toca **Compartir** (el cuadrado con la flecha hacia arriba) → **Añadir a pantalla de inicio**.
+3. Abre la app desde el icono nuevo. La primera vez carga el vocabulario; a partir de ahí funciona sin conexión.
 
-En **Ajustes → Importar vocabulario** puedes importar desde un archivo, pegando el texto o desde una URL. El formato es el mismo que el de `data/vokabeln.json`:
+**Android (Chrome)**
+1. Abre el enlace en Chrome.
+2. Menú **⋮** → **Instalar app** (o **Añadir a pantalla de inicio**).
+
+> [!IMPORTANT]
+> La app instalada guarda sus datos aparte del navegador. Usa siempre el icono de la pantalla de inicio y **exporta una copia de vez en cuando** (Ajustes → Exportar copia). En iOS, si borras el icono se borran también los datos.
+
+## Cómo funciona el aprendizaje
+
+### Una memoria por habilidad
+
+Reconocer *der Flohmarkt* (alemán → español), saber decirlo (español → alemán) y recordar que es *der* son habilidades distintas, así que cada una tiene su propio estado de memoria. Los verbos irregulares añaden una cuarta: sus formas (*fährt, ist gefahren*).
+
+Las habilidades se **desbloquean en orden**. Primero se aprende a reconocer la palabra. Cuando la recuerdas un día posterior al que la aprendiste y su estabilidad es de al menos 3 días, se desbloquean la escritura, el artículo y las formas, con un máximo de 10 desbloqueos al día.
+
+### El modelo de memoria (FSRS-5)
+
+Para cada habilidad, la app guarda dos valores:
+
+| Valor | Significado |
+|---|---|
+| **Estabilidad** | Días que el recuerdo aguanta en la memoria. |
+| **Dificultad** | Lo que te cuesta esa palabra en concreto, de 1 a 10. |
+
+Con ellos calcula la **probabilidad de que recuerdes la palabra hoy** y programa el siguiente repaso para el día en que esa probabilidad baje al **90 %** (configurable). Cada acierto aumenta la estabilidad y aleja el siguiente repaso; un fallo la reduce y lo acerca. El intervalo máximo es de 180 días, y se añade una pequeña variación aleatoria para que los repasos no se acumulen en el mismo día.
+
+### Calificación automática
+
+| Nota | Cuándo se aplica |
+|---|---|
+| 1 · Otra vez | Respuesta incorrecta. |
+| 2 · Difícil | Acierto lento (más del doble de tu tiempo medio) o escrito con un error de diéresis aceptado. |
+| 3 · Bien | Acierto normal. |
+| 4 · Fácil | Acierto rápido escribiendo. |
+
+El Test de cuatro opciones y Der · Die · Das nunca dan «Fácil», porque ahí acertar es más sencillo. En Contrarreloj el tiempo no cuenta, y en Tarjetas te evalúas tú con los cuatro botones.
+
+### La sesión diaria
+
+El **Repaso de hoy** se construye en este orden:
+
+1. **Repasos pendientes**, empezando por lo que estás más cerca de olvidar.
+2. **Hasta 10 palabras nuevas**, por orden de lección y empezando por tu nivel actual. Si hay más de 100 repasos atrasados, no entran palabras nuevas hasta que bajes la cola.
+3. **Un hueco de refuerzo** con hasta 3 palabras problemáticas, aunque no les toque.
+
+Las preguntas se mezclan evitando que salgan seguidas dos palabras del mismo tema o parecidas. Una palabra nueva o fallada se repite dentro de la misma sesión (aproximadamente al cabo de 1 y de 10 minutos) hasta que la aciertas. Si la fallas tres veces seguidas, sale de la sesión y vuelve al día siguiente. Tras un día sin estudiar, como mucho se atienden 100 repasos diarios (configurable), empezando por los más urgentes.
+
+Con los ajustes por defecto, la simulación incluida (60 días seguidos con un 85 % de acierto) da una media de unas **115 respuestas al día, unos 17 minutos**.
+
+### Estados de una palabra
+
+| Estado | Criterio |
+|---|---|
+| **Dominada** | Alemán → español, español → alemán y artículo con estabilidad de 21 días o más. |
+| **Problemática** ⚠️ | 4 olvidos o más tras haberla aprendido, o menos del 60 % de acierto en sus últimas 10 respuestas (con un mínimo de 5). Deja de serlo al recuperar el acierto y encadenar 5 aciertos seguidos. |
+| **Compleja** 🧠 | Marcada a mano o en el archivo: régimen preposicional o de caso, palabras que se confunden con otras o traducciones corregidas. |
+
+Las palabras problemáticas dan más XP, muestran más ayuda al fallarlas (ejemplo, notas y artículo en su color) y tienen su propio modo, **Refuerzo**.
+
+### Confusiones
+
+Si al escribir pones otra palabra de tu vocabulario, o en el Test eliges una opción equivocada, la app registra la pareja. A partir de ahí, esas palabras aparecen como distractores la una de la otra, y las parejas que confundes dos veces o más salen juntas en Refuerzo. La app también detecta si fallas sobre todo una pareja de artículos (por ejemplo, *die* y *das*) y te propone más sustantivos de esos géneros.
+
+### Sinónimos y antónimos
+
+En **Agrupa sinónimos** aparecen 3 o 4 grupos mezclados y hay que juntar las palabras que significan lo mismo. En **Une antónimos** se empareja cada palabra con su contrario. Los tableros se generan sin ambigüedades: nunca coinciden dos grupos que puedan confundirse (por ejemplo, *leicht/schwer* y *einfach/kompliziert* no salen juntos, porque *leicht* y *einfach* son sinónimos). Cada respuesta cuenta como un repaso de reconocimiento de las palabras que ya has empezado.
+
+### Niveles
+
+En **Ajustes → Niveles** se elige el nivel que estás cursando (por defecto, B1.1); sus palabras nuevas salen antes que las de otros niveles. Para un nivel anterior, **«Ya lo conozco»** pasa sus palabras a repaso en lugar de presentarlas como nuevas. Esos repasos se reparten en los meses siguientes, unos 17 al día, y sirven para comprobar que de verdad las sabes. Las palabras complejas se quedan como nuevas, y **«Deshacer»** devuelve a nuevas las que aún no hayas respondido.
+
+## Vocabulario incluido
+
+| Archivo | Contenido | Carga |
+|---|---|---|
+| `data/vokabeln.json` | 1247 palabras de nivel A2.2: lecciones 1–12 y verbos irregulares. | Al instalar la app. |
+| `data/B1.1_1.json` | 121 palabras de nivel B1.1 (Kapitel 1 y 2) con la etiqueta `B1.1_1`, más 21 grupos de sinónimos y 17 parejas de antónimos. | Automática, una sola vez, al actualizar la app. |
+| `data/relaciones.json` | 144 grupos de sinónimos y parejas de antónimos. | Al instalar la app. |
+
+Para practicar solo un bloque, por ejemplo el de un examen, ve a **Jugar** y filtra por **Etiqueta → B1.1_1**. Los filtros se aplican al Repaso de hoy y a todos los modos de juego.
+
+El vocabulario está clasificado en 11 temas: Familia, relaciones y fiestas · Sentimientos y opiniones · Estudios y aprendizaje · Trabajo y profesiones · Ocio, cultura y deporte · Medios y comunicación · Casa, hogar y animales · Ciudad, transporte y viajes · Trámites y servicios · Palabras útiles · Verbos irregulares.
+
+## Importar vocabulario propio
+
+Desde **Ajustes → Importar vocabulario** se puede importar un archivo, pegar el texto o indicar una URL. El formato es el mismo que el de los archivos incluidos:
 
 ```json
 {
   "version": 1,
-  "nivel": "A2.2",
+  "nivel": "B1.1",
   "palabras": [
     {
       "de": "Flohmarkt",
@@ -60,56 +151,16 @@ En **Ajustes → Importar vocabulario** puedes importar desde un archivo, pegand
       "plural": "Flohmärkte",
       "es": "mercadillo (de segunda mano)",
       "tipo": "sustantivo",
-      "nivel": "A2.2",
       "lektion": 1,
-      "tema": "Tiempo libre",
+      "tema": "Ocio, cultura y deporte",
       "lote": "Lektion 1",
       "ejemplo": "Am Samstag gehen wir auf den Flohmarkt.",
       "notas": null,
-      "etiquetas": [],
-      "revisar": false
+      "etiquetas": ["mi-etiqueta"],
+      "revisar": false,
+      "compleja": false
     }
-  ]
-}
-```
-
-| Campo | Obligatorio | Valores |
-|---|---|---|
-| `de` | sí | la palabra en alemán |
-| `es` | sí | la traducción |
-| `articulo` | no | `der`, `die`, `das` o `null` |
-| `tipo` | no | `sustantivo`, `verbo`, `adjetivo`, `adverbio`, `expresion`, `otro` (por defecto `otro`) |
-| `plural`, `nivel`, `tema`, `lote`, `ejemplo`, `notas` | no | texto o `null`. `ejemplo` admite varios separados por ` \| ` |
-| `lektion` | no | número o `null` |
-| `etiquetas` | no | lista de textos, p. ej. `["verbo irregular"]` |
-| `revisar` | no | `true` si conviene revisar la traducción |
-| `compleja` | no | `true` si la palabra es difícil aunque sea de un nivel que ya conoces (no pasa a repaso con "Ya lo conozco") |
-
-**Nivel.** Pon el nivel de cada archivo en `"nivel"` (arriba del todo o en cada palabra), con el formato `A2.2`, `B1.1`, `B1.2`… Las lecciones se distinguen por nivel: la Lektion 3 de B1.1 no se mezcla con la Lektion 3 de A2.2.
-
-**Temas.** Para que no vuelvan a multiplicarse, usa siempre uno de estos 11:
-
-| Tema | Qué incluye |
-|---|---|
-| Familia, relaciones y fiestas | familia, etapas de la vida, vecinos, celebraciones, ayudar a otros |
-| Sentimientos y opiniones | emociones, dar la opinión, consejos, propuestas |
-| Estudios y aprendizaje | colegio, universidad, exámenes, aprender, presentaciones |
-| Trabajo y profesiones | profesiones, buscar trabajo, el día a día en el trabajo |
-| Ocio, cultura y deporte | tiempo libre, deporte, cine, música, arte, excursiones |
-| Medios y comunicación | aparatos, internet, noticias, teléfono |
-| Casa, hogar y animales | vivienda, mudanzas, medidas, energía en casa, animales |
-| Ciudad, transporte y viajes | ciudad, coche, tren, avión, tráfico, viajes, restaurantes y hoteles |
-| Trámites y servicios | administración, banco, policía, atención al cliente |
-| Palabras útiles | palabras y expresiones generales, conectores, comparaciones |
-| Verbos irregulares | la lista de verbos irregulares |
-
-**Sinónimos y antónimos (opcional).** Puedes añadir una lista `relaciones` al mismo archivo (o en un archivo que solo tenga `relaciones`):
-
-```json
-{
-  "version": 1,
-  "nivel": "B1.1",
-  "palabras": [ … ],
+  ],
   "relaciones": [
     { "tipo": "sinonimos", "significado": "empezar", "palabras": [ { "de": "anfangen", "es": "empezar" }, { "de": "beginnen", "es": "comenzar" } ] },
     { "tipo": "antonimos", "palabras": [ { "de": "billig", "es": "barato" }, { "de": "teuer", "es": "caro" } ] }
@@ -117,96 +168,115 @@ En **Ajustes → Importar vocabulario** puedes importar desde un archivo, pegand
 }
 ```
 
-- `sinonimos`: dos o más palabras que significan lo mismo. Cada palabra solo debería estar en un grupo de sinónimos.
-- `antonimos`: exactamente dos palabras contrarias.
-- `es` es opcional si la palabra ya está en tu vocabulario. Las palabras que no estén en él también valen como fichas del juego, pero no tienen repaso propio.
+<details>
+<summary><strong>Referencia de campos</strong></summary>
 
-**Instrucción para la IA que genera los archivos.** Puedes copiarle esto:
+| Campo | Obligatorio | Valores |
+|---|---|---|
+| `de` | sí | La palabra en alemán. |
+| `es` | sí | La traducción. |
+| `articulo` | no | `der`, `die`, `das` o `null`. |
+| `tipo` | no | `sustantivo`, `verbo`, `adjetivo`, `adverbio`, `expresion` u `otro` (por defecto, `otro`). |
+| `nivel` | no | Formato `A2.2`, `B1.1`, `B1.2`… Puede ir en la raíz del archivo o en cada palabra. |
+| `lektion` | no | Número o `null`. Las lecciones se distinguen por nivel. |
+| `tema` | no | Uno de los 11 temas de la lista anterior. |
+| `plural`, `lote`, `ejemplo`, `notas` | no | Texto o `null`. `ejemplo` admite varios separados por ` \| `. |
+| `etiquetas` | no | Lista de textos, p. ej. `["verbo irregular"]`. |
+| `revisar` | no | `true` si conviene revisar la traducción. |
+| `compleja` | no | `true` si la palabra es difícil aunque sea de un nivel que ya conoces. |
+
+**Relaciones** (opcional): `sinonimos` agrupa dos o más palabras con el mismo significado, y cada palabra debería estar en un solo grupo. `antonimos` es siempre una pareja de exactamente dos palabras. El campo `es` es opcional si la palabra ya está en el vocabulario; las que no estén valen como fichas del juego, pero no tienen repaso propio.
+
+</details>
+
+<details>
+<summary><strong>Reglas de importación</strong></summary>
+
+- El identificador de cada palabra es `de` (en minúsculas y sin espacios) + `articulo` + `tipo`.
+- Las palabras nuevas se añaden. Las existentes actualizan sus textos y **conservan todo su progreso e historial**. Una palabra que ya existía en otro nivel conserva su nivel y su lección de origen.
+- Al terminar se muestra un resumen («12 nuevas, 3 actualizadas, 1 con error»). Las palabras con errores se omiten y el resto se importa.
+- Un sustantivo sin artículo se importa igualmente, pero no aparece en Der · Die · Das.
+- Las formas de los verbos irregulares se leen de `notas` con el patrón `er fährt, ist gefahren` (el «er» es opcional; se pueden añadir otras notas separadas por `;`).
+- Para importar desde una URL, el servidor debe permitir CORS. Los enlaces *raw* de GitHub funcionan.
+
+</details>
+
+<details>
+<summary><strong>Instrucciones para generar archivos con una IA</strong></summary>
 
 > Usa el formato JSON de Vokabeln. Pon `"nivel": "B1.1"` (o el que corresponda). En `tema` usa solo uno de estos: Familia, relaciones y fiestas · Sentimientos y opiniones · Estudios y aprendizaje · Trabajo y profesiones · Ocio, cultura y deporte · Medios y comunicación · Casa, hogar y animales · Ciudad, transporte y viajes · Trámites y servicios · Palabras útiles · Verbos irregulares. Marca `"compleja": true` en las palabras con régimen preposicional o de caso, en las que se confunden fácilmente con otras y en las que tengan una traducción corregida. Añade una lista `relaciones` con los grupos de sinónimos y las parejas de antónimos que aparezcan en la lección, completándolos con palabras básicas si hace falta.
 
-Reglas:
+</details>
 
-- El identificador de cada palabra es `de` (en minúsculas y sin espacios) + `articulo` + `tipo`.
-- Las palabras nuevas se añaden. Las que ya existen actualizan sus textos y **conservan todo su progreso e historial**.
-- Al terminar se muestra un resumen: "12 nuevas, 3 actualizadas, 1 con error". Las palabras con error se saltan y el resto se importa.
-- Un sustantivo sin artículo (p. ej. "Jura") se importa igual, pero no sale en Der · Die · Das.
-- Para el modo Verbos irregulares, las formas se leen de `notas` con este patrón: `er fährt, ist gefahren` (el "er" es opcional y puede haber más notas separadas por `;`).
-- Desde una URL, el servidor tiene que permitir el acceso desde otras webs (CORS). Los enlaces "raw" de GitHub funcionan.
+Las **copias de seguridad** (Ajustes → Exportar copia) son un formato distinto: contienen las palabras, el progreso, el historial completo, las estadísticas y los retos, y se recuperan con **Restaurar copia**, que reemplaza todos los datos.
 
-Las **copias de seguridad** (Ajustes → Exportar copia) son otro archivo distinto: contienen palabras, progreso, historial completo, estadísticas y retos, y se recuperan con "Restaurar copia", que reemplaza todo.
+## Arquitectura
 
-## 5. Cómo decide la app qué preguntarte
+Vokabeln está hecha con HTML, CSS y JavaScript (módulos ES) sin compilar y sin dependencias externas. Lo que hay en el repositorio es exactamente lo que se sirve.
 
-**Cada palabra tiene una "memoria" por dirección.** Reconocer *Flohmarkt* (alemán → español), saber decirlo (español → alemán) y recordar que es *der* (artículo) son cosas distintas, y cada una tiene su propio estado. Los verbos irregulares tienen además una cuarta, la de sus formas.
+```
+├── index.html, manifest.json, sw.js   Página, manifiesto PWA y service worker («cache first»)
+├── css/styles.css
+├── data/                              Vocabulario y relaciones incluidos
+├── js/
+│   ├── app.js                         Arranque y navegación
+│   ├── db.js                          IndexedDB con migraciones versionadas
+│   ├── modelo.js                      Utilidades puras: identificadores, fechas, comparación de texto
+│   ├── srs.js                         FSRS-5 y calificación automática (funciones puras)
+│   ├── scheduler.js                   Construcción de las sesiones
+│   ├── history.js                     Registro de respuestas, agregados y palabras problemáticas
+│   ├── stats.js, challenges.js        XP, niveles, racha, medallas y retos semanales
+│   ├── import.js                      Importación, paquetes incluidos y copias de seguridad
+│   ├── niveles.js                     «Ya lo conozco» y su deshacer
+│   ├── relaciones.js                  Sinónimos y antónimos: validación y tableros sin ambigüedades
+│   ├── games/                         Un módulo por modo de juego y sesion.js, que los ejecuta
+│   └── vistas/                        Pantallas: inicio, jugar, biblioteca, ficha, estadísticas, ajustes
+├── tests.html                         Batería de pruebas en el navegador
+└── tools/generar-iconos.mjs           Regenera los iconos PNG (solo desarrollo)
+```
 
-**Para cada una, la app estima cuánto tardarás en olvidarla.** Usa el algoritmo FSRS, el mismo que Anki. Guarda dos números: la *estabilidad* (cuántos días aguanta la palabra en tu memoria) y la *dificultad* (de 1 a 10). Con ellos calcula la probabilidad de que te acuerdes hoy y programa el siguiente repaso para el día en que esa probabilidad baje al 90 % (configurable). Si aciertas, la estabilidad crece y el siguiente repaso se aleja; si fallas, se acorta mucho. El intervalo máximo es de 180 días, y se añade un poco de azar para que no se junten todos los repasos el mismo día.
+**Integridad de los datos.** Como los datos solo existen en el dispositivo, la app sigue unas reglas estrictas (detalladas en [`CLAUDE.md`](CLAUDE.md)):
 
-**La nota de cada respuesta se deduce sola**, sin preguntarte:
+- El service worker solo gestiona la caché de archivos; nunca toca IndexedDB.
+- Todo cambio de esquema pasa por una migración versionada que conserva los datos existentes.
+- Antes de cada migración se guarda automáticamente una copia completa (se conservan las 3 últimas), restaurable desde Ajustes → Copias automáticas.
+- Las actualizaciones del vocabulario incluido nunca borran palabras ni progreso, y respetan las palabras editadas a mano.
 
-| Nota | Cuándo |
-|---|---|
-| 1 · Otra vez | fallo |
-| 2 · Difícil | acierto lento (más del doble de tu tiempo medio) o escrito con un error de diéresis aceptado |
-| 3 · Bien | acierto normal |
-| 4 · Fácil | acierto rápido escribiendo |
+## Desarrollo
 
-El test de cuatro opciones y Der · Die · Das nunca dan "Fácil", porque acertar ahí es más sencillo. En Contrarreloj el tiempo no cuenta. En Tarjetas te evalúas tú con los cuatro botones.
-
-**Niveles.** En Ajustes → Niveles eliges el nivel que estás cursando (por defecto B1.1); sus palabras nuevas salen antes que las de otros niveles. Para un nivel anterior que ya conoces, "Ya lo conozco" pasa sus palabras a repaso en vez de presentarlas como nuevas. Esos repasos se reparten en los próximos meses, unos 17 al día, y sirven para comprobar que de verdad las sabes. Una palabra pasada así no cuenta como dominada hasta que la aciertas. Se exceptúan las palabras marcadas como **complejas** 🧠, que siguen como nuevas: las de traducción corregida, las que se confunden con otra y las que llevan preposición fija (*sich interessieren für*, *stolz auf*…). Puedes marcar o desmarcar cualquier palabra como compleja desde su ficha, y "Deshacer" devuelve a nuevas las que todavía no hayas respondido.
-
-**Una palabra nueva o fallada se repite en la misma sesión**, al cabo de 1 y 10 minutos aproximadamente, hasta que la aciertas. Solo entonces pasa a intervalos de días. Si fallas la misma tres veces seguidas, sale de la sesión y vuelve mañana.
-
-**El "Repaso de hoy" se arma así:**
-
-1. Primero lo que toca hoy, empezando por lo que estás más cerca de olvidar.
-2. Hasta 10 palabras nuevas al día, por orden de lección. Si tienes más de 100 repasos pendientes, no entran nuevas hasta que bajes la cola.
-3. Un hueco de refuerzo con hasta 3 palabras problemáticas, aunque no les toque.
-
-Las preguntas se mezclan y se evita que salgan seguidas dos palabras del mismo tema o parecidas. Si un día no estudias, los atrasos no caen todos de golpe: se atienden como mucho 100 repasos al día (configurable), empezando por los más urgentes.
-
-**Las direcciones se desbloquean en orden.** Una palabra empieza en alemán → español. Cuando la aciertas en un día posterior al que la aprendiste y su estabilidad es de al menos 3 días, se desbloquean español → alemán (escribiendo), el artículo y, en los verbos irregulares, las formas. Entran como mucho 10 direcciones nuevas al día.
-
-**Dominada**: una palabra lo está cuando alemán → español, español → alemán y el artículo tienen todas una estabilidad de 21 días o más.
-
-**Problemática**: una palabra con 4 olvidos o más después de haberla aprendido, o con menos del 60 % de acierto en sus últimas 10 respuestas (con un mínimo de 5). Se marca con ⚠️, da más XP, muestra más ayuda cuando la fallas (ejemplo, notas y artículo en su color) y tiene su propia sesión de Refuerzo. Deja de serlo cuando su acierto reciente se recupera y encadenas 5 aciertos seguidos.
-
-**Sinónimos y antónimos.** En "Agrupa sinónimos" aparecen 3 o 4 grupos mezclados y juntas los que significan lo mismo. En "Une antónimos" emparejas cada palabra con su contrario. Los tableros nunca mezclan sinónimos que se presten a confusión: por ejemplo, *leicht/schwer* y *einfach/kompliziert* no salen a la vez, porque *leicht* y *einfach* son sinónimos. Salen antes las relaciones que incluyen palabras tuyas ya empezadas y flojas. Cada palabra de tu vocabulario que ya hayas empezado registra un acierto o un fallo en reconocimiento (alemán → español). Si usas la pista de traducción, el acierto cuenta como "Difícil".
-
-**Confusiones**: si al escribir pones otra palabra de tu vocabulario, o en el test eliges una opción equivocada, la app guarda la pareja. Esas palabras aparecerán como opciones falsas la una de la otra, y las parejas que confundes dos veces o más salen juntas en el modo Refuerzo. También detecta si fallas sobre todo una pareja de artículos (por ejemplo *die* y *das*) y te pone más sustantivos de esos géneros.
-
-Con los ajustes por defecto, la simulación de `tests.html` (60 días seguidos con un 85 % de acierto) da unas 115 respuestas al día de media, unos 17 minutos, con 600 palabras empezadas. Si además das A2 por conocido, sube a unas 140 al día, unos 21 minutos. Hacia el segundo mes se llega a los 100 repasos diarios y algunos días no entran palabras nuevas. Si se te hace mucho, baja las palabras nuevas por día o sube los repasos máximos.
-
-## 6. Desarrollo y pruebas
-
-No hace falta instalar nada. Para probar en el ordenador:
+No hace falta instalar nada. Basta con servir la carpeta:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-- App: `http://localhost:8000/`
-- Pruebas: `http://localhost:8000/tests.html`. Cubren el algoritmo, el planificador, la importación, los retos y la simulación de 60 días.
-
-Estructura:
-
-| Archivo | Qué hace |
+| URL | Contenido |
 |---|---|
-| `index.html`, `manifest.json`, `sw.js` | página, manifiesto de la PWA y service worker ("cache first") |
-| `js/app.js` | arranque y navegación |
-| `js/db.js` | IndexedDB, con migraciones versionadas |
-| `js/modelo.js` | utilidades puras: identificadores, fechas, comparación de texto |
-| `js/srs.js` | FSRS-5 y calificación automática (funciones puras) |
-| `js/scheduler.js` | arma las sesiones |
-| `js/history.js` | registro de respuestas, agregados y palabras problemáticas |
-| `js/stats.js`, `js/challenges.js` | XP, niveles, racha, medallas y retos semanales |
-| `js/import.js` | importación, revisiones del vocabulario incluido y copias de seguridad |
-| `js/niveles.js` | niveles: "Ya lo conozco" y su deshacer |
-| `js/relaciones.js` | sinónimos y antónimos: validación y tableros sin ambigüedades |
-| `js/games/` | un archivo por modo de juego, más `sesion.js`, que los ejecuta |
-| `js/vistas/` | las pantallas |
-| `tools/generar-iconos.mjs` | regenera los iconos PNG (solo para desarrollo) |
+| `http://localhost:8000/` | La aplicación. |
+| `http://localhost:8000/tests.html` | Pruebas: algoritmo, planificador, importación, migraciones, retos, sinónimos y antónimos, y una simulación de 60 días. |
 
-Para cambiar el esquema de la base de datos, añade una función a `MIGRACIONES` en `js/db.js` y sube `VERSION_BD`. Antes de migrar, la app guarda sola una copia completa en el almacén `backups` (conserva las 3 últimas), que se puede restaurar en Ajustes → Copias automáticas. Las reglas completas están en `CLAUDE.md`.
+Las pruebas deben pasar antes de cada commit.
 
-El vocabulario incluido lleva un número `revision`. Si lo cambias, por ejemplo para reorganizar temas, súbelo: al actualizar, la app aplicará los campos `tema` y `compleja` a las palabras ya instaladas sin tocar el progreso. Las palabras que hayas editado a mano no se tocan. Lo mismo vale para `data/relaciones.json`.
+## Despliegue y actualizaciones
+
+La app se sirve desde **GitHub Pages** (Settings → Pages → *Deploy from a branch*, rama `main`, carpeta `/ (root)`). Todas las rutas son relativas, así que funciona en cualquier subdirectorio.
+
+**Publicar una versión nueva:**
+
+1. Sube la versión de la caché en `sw.js`: `const CACHE = 'vokabeln-v3';` → `'vokabeln-v4'`.
+2. Si has añadido archivos, inclúyelos en la lista `ARCHIVOS` de `sw.js`.
+3. Sube los cambios a `main`.
+
+Al abrir la app aparecerá el aviso **«Hay una actualización, toca para recargar»**. Al tocarlo se activa la versión nueva y se elimina la caché anterior; los datos del usuario no se tocan. Si no se sube la versión de la caché, los dispositivos seguirán usando los archivos antiguos.
+
+**Añadir un paquete de vocabulario que se cargue solo:** sube el archivo a `data/`, añade su ruta a `PAQUETES` en `js/import.js` y a `ARCHIVOS` en `sw.js`, y sube `CACHE`. Al actualizarse, la app lo importa una única vez.
+
+**Revisar el vocabulario incluido:** `data/vokabeln.json` y `data/relaciones.json` llevan un número `revision`. Al subirlo, la app aplica los campos `tema` y `compleja` a las palabras ya instaladas sin tocar el progreso ni las palabras editadas a mano.
+
+**Cambiar el esquema de la base de datos:** añade una función a `MIGRACIONES` en `js/db.js` y sube `VERSION_BD`.
+
+---
+
+<div align="center">
+<sub>Hecho para aprender alemán un poco cada día · <a href="https://adunainigo.github.io/Merkwort/">adunainigo.github.io/Merkwort</a></sub>
+</div>
