@@ -1,0 +1,2729 @@
+{
+  "version": 1,
+  "nivel": "B1.1",
+  "fuente": "Aspekte neu B1 plus · Wortschatz Kapitel 1 y 2 (1ª evaluación)",
+  "palabras": [
+    {
+      "de": "Alltag",
+      "articulo": "der",
+      "plural": null,
+      "es": "la vida cotidiana, el día a día, la rutina",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Mein Alltag ist ziemlich stressig.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Wahnsinn",
+      "articulo": "der",
+      "plural": null,
+      "es": "locura",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Ocio, cultura y deporte",
+      "lote": "Lektion 1",
+      "ejemplo": "Wahnsinn! So ein tolles Spiel.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "ohne Ende",
+      "articulo": null,
+      "plural": null,
+      "es": "a montones, sin parar, muchísimo",
+      "tipo": "expresion",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich habe Stress ohne Ende.",
+      "notas": "coloquial (= sehr viel)",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "Geschäftsreise",
+      "articulo": "die",
+      "plural": "Geschäftsreisen",
+      "es": "viaje de negocios",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Ciudad, transporte y viajes",
+      "lote": "Lektion 1",
+      "ejemplo": "Nächste Woche bin ich auf Geschäftsreise.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "gießen",
+      "articulo": null,
+      "plural": null,
+      "es": "regar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Familia, relaciones y fiestas",
+      "lote": "Lektion 1",
+      "ejemplo": "die Blumen gießen",
+      "notas": "er gießt, hat gegossen",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "einräumen",
+      "articulo": null,
+      "plural": null,
+      "es": "colocar, ordenar (guardar algo en su sitio); cargar (el lavavajillas)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Casa, hogar y animales",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich räume die Spülmaschine ein. | Die Schränke einräumen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Sauerei",
+      "articulo": "die",
+      "plural": "Sauereien",
+      "es": "porquería, marranada; (fig.) una vergüenza",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Was für eine Sauerei in der Küche!",
+      "notas": "coloquial",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "sterben",
+      "articulo": null,
+      "plural": null,
+      "es": "morir",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Mein Großvater ist letztes Jahr gestorben.",
+      "notas": "er stirbt, ist gestorben",
+      "etiquetas": [
+        "verbo irregular",
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "anbauen",
+      "articulo": null,
+      "plural": null,
+      "es": "cultivar (plantas, verduras)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Casa, hogar y animales",
+      "lote": "Lektion 1",
+      "ejemplo": "Früher haben wir Gemüse im Garten angebaut.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "ernten",
+      "articulo": null,
+      "plural": null,
+      "es": "cosechar, recoger (la cosecha)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Casa, hogar y animales",
+      "lote": "Lektion 1",
+      "ejemplo": "Im Herbst ernten wir die Äpfel.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "nähen",
+      "articulo": null,
+      "plural": null,
+      "es": "coser",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Casa, hogar y animales",
+      "lote": "Lektion 1",
+      "ejemplo": "Meine Oma hat ihre Kleider selbst genäht.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Spülmaschine",
+      "articulo": "die",
+      "plural": "Spülmaschinen",
+      "es": "lavavajillas",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Casa, hogar y animales",
+      "lote": "Lektion 1",
+      "ejemplo": "Die Spülmaschine ist kaputt.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Staubsauger",
+      "articulo": "der",
+      "plural": "Staubsauger",
+      "es": "aspiradora",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Casa, hogar y animales",
+      "lote": "Lektion 1",
+      "ejemplo": "Wo ist der Staubsauger?",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "höchstwahrscheinlich",
+      "articulo": null,
+      "plural": null,
+      "es": "muy probablemente, con toda probabilidad",
+      "tipo": "adverbio",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Er kommt höchstwahrscheinlich morgen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "pflegen",
+      "articulo": null,
+      "plural": null,
+      "es": "cuidar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Ciudad, transporte y viajes",
+      "lote": "Lektion 1",
+      "ejemplo": "Freundschaften muss man pflegen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "auf dem Laufenden sein",
+      "articulo": null,
+      "plural": null,
+      "es": "estar al día, estar al corriente",
+      "tipo": "expresion",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 1",
+      "ejemplo": "Über die Nachrichten bleibe ich immer auf dem Laufenden.",
+      "notas": "también: auf dem Laufenden bleiben (mantenerse al día)",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "übersichtlich",
+      "articulo": null,
+      "plural": null,
+      "es": "claro, bien organizado, fácil de abarcar (p. ej. unos apuntes)",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Deine Notizen sind sehr übersichtlich.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Kissen",
+      "articulo": "das",
+      "plural": "Kissen",
+      "es": "cojín, almohada",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Familia, relaciones y fiestas",
+      "lote": "Lektion 1",
+      "ejemplo": "Das Kissen auf dem Sofa ist neu.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Stimme",
+      "articulo": "die",
+      "plural": "Stimmen",
+      "es": "voz",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 1",
+      "ejemplo": "Sie hat eine schöne Stimme.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "sich etwas besorgen",
+      "articulo": null,
+      "plural": null,
+      "es": "conseguirse algo, procurarse algo",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Trabajo y profesiones",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich muss mir einen Job besorgen.",
+      "notas": "sich (Dat.) etwas besorgen",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "Loch",
+      "articulo": "das",
+      "plural": "Löcher",
+      "es": "agujero",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich habe ein Loch im Bauch.",
+      "notas": "ein Loch im Bauch haben = tener mucha hambre (coloquial)",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "anstehen",
+      "articulo": null,
+      "plural": null,
+      "es": "hacer cola; estar pendiente",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Ciudad, transporte y viajes",
+      "lote": "Lektion 1",
+      "ejemplo": "Wir mussten eine Stunde anstehen.",
+      "notas": "er steht an, hat angestanden; Präteritum: stand an; Schlange stehen = hacer cola",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "draufgehen",
+      "articulo": null,
+      "plural": null,
+      "es": "palmarla, morirse; (dinero, tiempo) gastarse",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Bei dem Unfall wäre er fast draufgegangen.",
+      "notas": "er geht drauf, ist draufgegangen; Präteritum: ging drauf; coloquial (= sterben)",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "auslassen",
+      "articulo": null,
+      "plural": null,
+      "es": "omitir, saltarse algo; etwas an jdm. auslassen = descargar (la rabia) en alguien",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": "Du hast eine Zeile ausgelassen. | Er lässt seine Wut an mir aus.",
+      "notas": "er lässt aus, hat ausgelassen; Präteritum: ließ aus",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "Gefallen",
+      "articulo": "der",
+      "plural": "Gefallen",
+      "es": "favor",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Kannst du mir einen Gefallen tun?",
+      "notas": "jemandem (Dat.) einen Gefallen tun = hacer un favor a alguien",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "Gefahr",
+      "articulo": "die",
+      "plural": "Gefahren",
+      "es": "peligro",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Das ist eine große Gefahr für die Umwelt.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "tot umfallen",
+      "articulo": null,
+      "plural": null,
+      "es": "caerse muerto, morirse de repente",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich bin so müde, ich falle gleich tot um.",
+      "notas": "er fällt tot um, ist tot umgefallen; Präteritum: fiel tot um; coloquial (= sterben)",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Sinnesorgan",
+      "articulo": "das",
+      "plural": "Sinnesorgane",
+      "es": "órgano sensorial",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 1",
+      "ejemplo": "Das Auge ist ein Sinnesorgan.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "empfinden",
+      "articulo": null,
+      "plural": null,
+      "es": "sentir, percibir",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": "Jeder empfindet Zeit anders.",
+      "notas": "er empfindet, hat empfunden; Präteritum: empfand",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Lehre",
+      "articulo": "die",
+      "plural": "Lehren",
+      "es": "aprendizaje, formación profesional; teoría, ciencia (= Wissenschaft)",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Trabajo y profesiones",
+      "lote": "Lektion 1",
+      "ejemplo": "die Lehre vom Zeitempfinden",
+      "notas": "= Ausbildung",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "enorm",
+      "articulo": null,
+      "plural": null,
+      "es": "enorme; enormemente, muchísimo",
+      "tipo": "adverbio",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Das hat mir enorm geholfen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "regulieren",
+      "articulo": null,
+      "plural": null,
+      "es": "regular, ajustar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Der Körper reguliert die Temperatur.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Zeitempfinden",
+      "articulo": "das",
+      "plural": null,
+      "es": "percepción del tiempo",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 1",
+      "ejemplo": "Das Zeitempfinden ist bei Kindern anders.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "innere Uhr",
+      "articulo": "die",
+      "plural": null,
+      "es": "reloj interno (biológico)",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 1",
+      "ejemplo": "Meine innere Uhr weckt mich um sechs.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "ticken",
+      "articulo": null,
+      "plural": null,
+      "es": "hacer tictac",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Die innere Uhr tickt.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "topfit",
+      "articulo": null,
+      "plural": null,
+      "es": "en plena forma, a tope",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Ocio, cultura y deporte",
+      "lote": "Lektion 1",
+      "ejemplo": "Nach dem Urlaub bin ich wieder topfit.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "verkraften",
+      "articulo": null,
+      "plural": null,
+      "es": "sobrellevar, asimilar, encajar (algo difícil)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": "Sie hat die Trennung schlecht verkraftet.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "hellwach",
+      "articulo": null,
+      "plural": null,
+      "es": "totalmente despierto, bien despierto",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Um Mitternacht war ich noch hellwach.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "sich anpassen",
+      "articulo": null,
+      "plural": null,
+      "es": "adaptarse (a)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Der Körper passt sich an die neue Zeit an.",
+      "notas": "sich an etwas (Akk.) anpassen",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "vergehen",
+      "articulo": null,
+      "plural": null,
+      "es": "pasar (el tiempo)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Familia, relaciones y fiestas",
+      "lote": "Lektion 1",
+      "ejemplo": "Die Zeit vergeht schnell.",
+      "notas": "er vergeht, ist vergangen",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "unternehmen",
+      "articulo": null,
+      "plural": null,
+      "es": "emprender, hacer (una actividad)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": "Was wollen wir am Wochenende unternehmen?",
+      "notas": "er unternimmt, hat unternommen",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Gehirn",
+      "articulo": "das",
+      "plural": "Gehirne",
+      "es": "cerebro",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 1",
+      "ejemplo": "Das Gehirn verarbeitet Informationen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "verarbeiten",
+      "articulo": null,
+      "plural": null,
+      "es": "procesar (información); asimilar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 1",
+      "ejemplo": "Informationen im Gehirn verarbeiten.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Verbindung",
+      "articulo": "die",
+      "plural": "Verbindungen",
+      "es": "conexión, unión",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 1",
+      "ejemplo": "Die Verbindung ist schlecht.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Effekt",
+      "articulo": "der",
+      "plural": "Effekte",
+      "es": "efecto",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Das hat einen positiven Effekt.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "erleben",
+      "articulo": null,
+      "plural": null,
+      "es": "vivir, experimentar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Ocio, cultura y deporte",
+      "lote": "Lektion 1",
+      "ejemplo": "Im Urlaub haben wir viel erlebt.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Widerspruch",
+      "articulo": "der",
+      "plural": "Widersprüche",
+      "es": "contradicción; objeción, réplica",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": "Das ist ein Widerspruch!",
+      "notas": "corregido: en tus apuntes ponía solo «réplica/protesta»; el sentido principal es «contradicción»",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": true,
+      "compleja": true
+    },
+    {
+      "de": "Vielzahl",
+      "articulo": "die",
+      "plural": null,
+      "es": "multitud, gran cantidad",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Das Handy hat eine Vielzahl an Funktionen.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "unverzichtbar",
+      "articulo": null,
+      "plural": null,
+      "es": "indispensable, imprescindible",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Das Handy ist für viele unverzichtbar.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Faszination",
+      "articulo": "die",
+      "plural": null,
+      "es": "fascinación",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": "Die Faszination für Technik ist groß.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Interaktion",
+      "articulo": "die",
+      "plural": "Interaktionen",
+      "es": "interacción",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 1",
+      "ejemplo": "die soziale Interaktion",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "App",
+      "articulo": "die",
+      "plural": "Apps",
+      "es": "aplicación (app)",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich habe eine neue App heruntergeladen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Individualität",
+      "articulo": "die",
+      "plural": null,
+      "es": "individualidad",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": null,
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Rückzugsort",
+      "articulo": "der",
+      "plural": "Rückzugsorte",
+      "es": "refugio, lugar de retiro (donde estar tranquilo)",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Casa, hogar y animales",
+      "lote": "Lektion 1",
+      "ejemplo": "Mein Zimmer ist mein Rückzugsort.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Panik",
+      "articulo": "die",
+      "plural": null,
+      "es": "pánico",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": "Er ist in Panik geraten.",
+      "notas": "solo singular; in Panik geraten = entrar en pánico",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "starren",
+      "articulo": null,
+      "plural": null,
+      "es": "mirar fijamente (a)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 1",
+      "ejemplo": "Er starrt ständig auf sein Handy.",
+      "notas": "auf etwas (Akk.) starren",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "Erfahrung",
+      "articulo": "die",
+      "plural": "Erfahrungen",
+      "es": "experiencia",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Trabajo y profesiones",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich habe gute Erfahrungen gemacht.",
+      "notas": "Erfahrungen machen = tener experiencias",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Auszeit",
+      "articulo": "die",
+      "plural": "Auszeiten",
+      "es": "pausa, descanso, tiempo de desconexión",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Ocio, cultura y deporte",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich brauche eine Auszeit.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Benachrichtigung",
+      "articulo": "die",
+      "plural": "Benachrichtigungen",
+      "es": "notificación, aviso",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 1",
+      "ejemplo": "Ich habe die Benachrichtigungen ausgeschaltet.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "unterdrücken",
+      "articulo": null,
+      "plural": null,
+      "es": "reprimir, contener, ocultar (un sentimiento)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 1",
+      "ejemplo": "Sie unterdrückt ihre Gefühle.",
+      "notas": "corregido: «bajo presión» no es una traducción; es reprimir/contener",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": true,
+      "compleja": true
+    },
+    {
+      "de": "Phase",
+      "articulo": "die",
+      "plural": "Phasen",
+      "es": "fase",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 1,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 1",
+      "ejemplo": "Das ist nur eine Phase.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "sich trauen",
+      "articulo": null,
+      "plural": null,
+      "es": "atreverse",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "Sie traut sich, neue Wege zu gehen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "unterwegs sein",
+      "articulo": null,
+      "plural": null,
+      "es": "estar fuera / de camino, andar por ahí",
+      "tipo": "expresion",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Ciudad, transporte y viajes",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich bin oft in der Stadt unterwegs.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Angst haben vor",
+      "articulo": null,
+      "plural": null,
+      "es": "tener miedo de/a",
+      "tipo": "expresion",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich habe Angst vor der Prüfung.",
+      "notas": "+ Dat.",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "verlieren",
+      "articulo": null,
+      "plural": null,
+      "es": "perder",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Wir haben das Spiel verloren.",
+      "notas": "er verliert, hat verloren",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "aufmachen",
+      "articulo": null,
+      "plural": null,
+      "es": "abrir; abrir (un negocio nuevo)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Trabajo y profesiones",
+      "lote": "Lektion 2",
+      "ejemplo": "Sie hat einen eigenen Laden aufgemacht.",
+      "notas": "= neu eröffnen",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Fähigkeit",
+      "articulo": "die",
+      "plural": "Fähigkeiten",
+      "es": "capacidad, habilidad",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Er hat viele Fähigkeiten.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "regelmäßig",
+      "articulo": null,
+      "plural": null,
+      "es": "regular; regularmente",
+      "tipo": "adverbio",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich lerne regelmäßig.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "vorhaben",
+      "articulo": null,
+      "plural": null,
+      "es": "tener previsto, planear",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich habe vor, ein Geschäft zu eröffnen.",
+      "notas": "separable: vor|haben; er hat vor, hat vorgehabt",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Möglichkeit",
+      "articulo": "die",
+      "plural": "Möglichkeiten",
+      "es": "posibilidad, oportunidad",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich hatte noch keine Möglichkeit, zu planen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "festlegen",
+      "articulo": null,
+      "plural": null,
+      "es": "fijar, establecer (p. ej. una cita)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Trabajo y profesiones",
+      "lote": "Lektion 2",
+      "ejemplo": "Wir müssen einen Termin festlegen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Angebot",
+      "articulo": "das",
+      "plural": "Angebote",
+      "es": "oferta",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Trabajo y profesiones",
+      "lote": "Lektion 2",
+      "ejemplo": "Das Angebot ist sehr gut.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Macht",
+      "articulo": "die",
+      "plural": null,
+      "es": "poder",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Wissen ist Macht.",
+      "notas": "solo singular (en este sentido)",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Allgemeinbildung",
+      "articulo": "die",
+      "plural": null,
+      "es": "cultura general",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Allgemeinbildung ist wichtig.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "auswendig lernen",
+      "articulo": null,
+      "plural": null,
+      "es": "aprender de memoria",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich muss das Gedicht auswendig lernen.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "recherchieren",
+      "articulo": null,
+      "plural": null,
+      "es": "investigar, buscar información",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich recherchiere im Internet.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Zusammenhang",
+      "articulo": "der",
+      "plural": "Zusammenhänge",
+      "es": "relación, conexión; contexto",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Zusammenhänge verstehen",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "vermitteln",
+      "articulo": null,
+      "plural": null,
+      "es": "transmitir (conocimientos); mediar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Die Schule soll Wissen vermitteln.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "betrachten",
+      "articulo": null,
+      "plural": null,
+      "es": "observar, examinar, considerar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Man sollte das kritisch betrachten.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "filtern",
+      "articulo": null,
+      "plural": null,
+      "es": "filtrar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 2",
+      "ejemplo": "Informationen filtern",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "verknüpfen",
+      "articulo": null,
+      "plural": null,
+      "es": "relacionar, vincular, enlazar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Informationen verknüpfen",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Datenflut",
+      "articulo": "die",
+      "plural": null,
+      "es": "avalancha (aluvión) de datos",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Medios y comunicación",
+      "lote": "Lektion 2",
+      "ejemplo": "die Datenflut im Internet",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "verfügen über",
+      "articulo": null,
+      "plural": null,
+      "es": "disponer de, contar con",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Er verfügt über viel Wissen.",
+      "notas": "+ Akk.",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "enthalten",
+      "articulo": null,
+      "plural": null,
+      "es": "contener",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Das Buch enthält viele Informationen.",
+      "notas": "er enthält, hat enthalten; Präteritum: enthielt",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "notwendig",
+      "articulo": null,
+      "plural": null,
+      "es": "necesario",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Das ist nicht notwendig.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "ständig",
+      "articulo": null,
+      "plural": null,
+      "es": "constantemente",
+      "tipo": "adverbio",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Ocio, cultura y deporte",
+      "lote": "Lektion 2",
+      "ejemplo": "Sie rufen ständig an.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "gesellschaftlich",
+      "articulo": null,
+      "plural": null,
+      "es": "social (de la sociedad)",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "gesellschaftliche Themen",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Ziel",
+      "articulo": "das",
+      "plural": "Ziele",
+      "es": "objetivo, meta",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Mein Ziel ist B1.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "benutzen",
+      "articulo": null,
+      "plural": null,
+      "es": "usar, utilizar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich benutze oft Google.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "reichen",
+      "articulo": null,
+      "plural": null,
+      "es": "bastar, ser suficiente; alcanzar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Das reicht nicht.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "in der Lage sein",
+      "articulo": null,
+      "plural": null,
+      "es": "estar en condiciones de, ser capaz de",
+      "tipo": "expresion",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich bin nicht in der Lage, das zu machen.",
+      "notas": "= etwas können",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "unterscheiden",
+      "articulo": null,
+      "plural": null,
+      "es": "distinguir, diferenciar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Man muss wichtige und unwichtige Informationen unterscheiden.",
+      "notas": "er unterscheidet, hat unterschieden; Präteritum: unterschied",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "umgehen mit",
+      "articulo": null,
+      "plural": null,
+      "es": "manejar, tratar, lidiar con (algo/alguien)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "Wie gehst du mit Stress um?",
+      "notas": "er geht um, ist umgegangen; Präteritum: ging um; + Dat.",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "herstellen",
+      "articulo": null,
+      "plural": null,
+      "es": "establecer (relaciones); fabricar, producir",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Trabajo y profesiones",
+      "lote": "Lektion 2",
+      "ejemplo": "Zusammenhänge herstellen",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "außergewöhnlich",
+      "articulo": null,
+      "plural": null,
+      "es": "extraordinario, excepcional",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Sie hat ein außergewöhnliches Talent.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "begabt",
+      "articulo": null,
+      "plural": null,
+      "es": "dotado, con talento",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Er ist musikalisch sehr begabt.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Genie",
+      "articulo": "das",
+      "plural": "Genies",
+      "es": "genio",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Mozart war ein Genie.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "bestehen",
+      "articulo": null,
+      "plural": null,
+      "es": "aprobar (un examen)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Familia, relaciones y fiestas",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich habe den Test bestanden.",
+      "notas": "er besteht, hat bestanden; lo contrario: durchfallen",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "Lerntechnik",
+      "articulo": "die",
+      "plural": "Lerntechniken",
+      "es": "técnica de aprendizaje",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Welche Lerntechnik benutzt du?",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Erfolg",
+      "articulo": "der",
+      "plural": "Erfolge",
+      "es": "éxito",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Ocio, cultura y deporte",
+      "lote": "Lektion 2",
+      "ejemplo": "Viel Erfolg!",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "beherrschen",
+      "articulo": null,
+      "plural": null,
+      "es": "dominar (un instrumento, un idioma)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Sie beherrscht drei Instrumente.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "hart arbeiten",
+      "articulo": null,
+      "plural": null,
+      "es": "trabajar duro",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Trabajo y profesiones",
+      "lote": "Lektion 2",
+      "ejemplo": "Für den Erfolg muss man hart arbeiten.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "herausfinden",
+      "articulo": null,
+      "plural": null,
+      "es": "averiguar, descubrir",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich habe herausgefunden, wie es funktioniert.",
+      "notas": "er findet heraus, hat herausgefunden; Präteritum: fand heraus",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Talent",
+      "articulo": "das",
+      "plural": "Talente",
+      "es": "talento",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Ocio, cultura y deporte",
+      "lote": "Lektion 2",
+      "ejemplo": "Sie hat Talent für Musik.",
+      "notas": "Talent für etwas haben",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Übung",
+      "articulo": "die",
+      "plural": "Übungen",
+      "es": "práctica; ejercicio",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Das braucht jahrelange Übung.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Können",
+      "articulo": "das",
+      "plural": null,
+      "es": "saber hacer, habilidad, destreza",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Sein Können ist beeindruckend.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "erreichen",
+      "articulo": null,
+      "plural": null,
+      "es": "lograr, alcanzar; localizar, contactar (por teléfono)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Trámites y servicios",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich habe mein Ziel erreicht.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "unabhängig von",
+      "articulo": null,
+      "plural": null,
+      "es": "independiente(mente) de",
+      "tipo": "expresion",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "unabhängig vom Alter",
+      "notas": "+ Dat.",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "Durchhaltevermögen",
+      "articulo": "das",
+      "plural": null,
+      "es": "perseverancia, constancia, aguante (no tirar la toalla)",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "Zum Lernen braucht man Durchhaltevermögen.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Begeisterung",
+      "articulo": "die",
+      "plural": null,
+      "es": "entusiasmo",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "Sie spielt mit großer Begeisterung.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "begehen",
+      "articulo": null,
+      "plural": null,
+      "es": "cometer (un error, un delito)",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "einen Fehler begehen",
+      "notas": "er begeht, hat begangen; Präteritum: beging",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "zugeben",
+      "articulo": null,
+      "plural": null,
+      "es": "admitir, reconocer",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "Er gibt seinen Fehler zu.",
+      "notas": "er gibt zu, hat zugegeben; Präteritum: gab zu",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "ein schwerer Fehler",
+      "articulo": null,
+      "plural": null,
+      "es": "un error grave",
+      "tipo": "expresion",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Das war ein schwerer Fehler.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "lernen aus",
+      "articulo": null,
+      "plural": null,
+      "es": "aprender de",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Estudios y aprendizaje",
+      "lote": "Lektion 2",
+      "ejemplo": "Aus Fehlern lernt man.",
+      "notas": "+ Dat.",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "Müdigkeit",
+      "articulo": "die",
+      "plural": null,
+      "es": "cansancio",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "Vor Müdigkeit konnte ich nicht lernen.",
+      "notas": "solo singular",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Gewohnheit",
+      "articulo": "die",
+      "plural": "Gewohnheiten",
+      "es": "costumbre, hábito",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Das ist eine schlechte Gewohnheit.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "Umgang",
+      "articulo": "der",
+      "plural": null,
+      "es": "trato, manejo (de/con algo)",
+      "tipo": "sustantivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "den Umgang mit Fehlern lernen",
+      "notas": "solo singular; der Umgang mit + Dat.",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": true
+    },
+    {
+      "de": "peinlich",
+      "articulo": null,
+      "plural": null,
+      "es": "vergonzoso, embarazoso",
+      "tipo": "adjetivo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Sentimientos y opiniones",
+      "lote": "Lektion 2",
+      "ejemplo": "Das war mir so peinlich.",
+      "notas": "corregido, en tus apuntes ponía «desgraciadamente»",
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": true,
+      "compleja": true
+    },
+    {
+      "de": "verstecken",
+      "articulo": null,
+      "plural": null,
+      "es": "esconder, ocultar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Man sollte Fehler nicht verstecken.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "vermeiden",
+      "articulo": null,
+      "plural": null,
+      "es": "evitar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Fehler vermeiden",
+      "notas": "er vermeidet, hat vermieden; Präteritum: vermied",
+      "etiquetas": [
+        "B1.1_1",
+        "verbo irregular"
+      ],
+      "revisar": false,
+      "compleja": false
+    },
+    {
+      "de": "verbessern",
+      "articulo": null,
+      "plural": null,
+      "es": "mejorar",
+      "tipo": "verbo",
+      "nivel": "B1.1",
+      "lektion": 2,
+      "tema": "Palabras útiles",
+      "lote": "Lektion 2",
+      "ejemplo": "Ich will mein Deutsch verbessern.",
+      "notas": null,
+      "etiquetas": [
+        "B1.1_1"
+      ],
+      "revisar": false,
+      "compleja": false
+    }
+  ],
+  "relaciones": [
+    {
+      "tipo": "sinonimos",
+      "significado": "morir",
+      "palabras": [
+        {
+          "de": "sterben",
+          "es": "morir"
+        },
+        {
+          "de": "draufgehen",
+          "es": "palmarla (coloq.)"
+        },
+        {
+          "de": "tot umfallen",
+          "es": "caerse muerto"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "sentir, percibir",
+      "palabras": [
+        {
+          "de": "empfinden",
+          "es": "sentir, percibir"
+        },
+        {
+          "de": "fühlen",
+          "es": "sentir"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "imprescindible",
+      "palabras": [
+        {
+          "de": "unverzichtbar",
+          "es": "indispensable"
+        },
+        {
+          "de": "unentbehrlich",
+          "es": "imprescindible"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "abrir (un negocio)",
+      "palabras": [
+        {
+          "de": "aufmachen",
+          "es": "abrir"
+        },
+        {
+          "de": "eröffnen",
+          "es": "inaugurar, abrir"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "averiguar",
+      "palabras": [
+        {
+          "de": "herausfinden",
+          "es": "averiguar"
+        },
+        {
+          "de": "entdecken",
+          "es": "descubrir"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "lograr",
+      "palabras": [
+        {
+          "de": "erreichen",
+          "es": "lograr, alcanzar"
+        },
+        {
+          "de": "schaffen",
+          "es": "conseguir"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "usar",
+      "palabras": [
+        {
+          "de": "benutzen",
+          "es": "usar"
+        },
+        {
+          "de": "verwenden",
+          "es": "utilizar"
+        },
+        {
+          "de": "nutzen",
+          "es": "aprovechar, usar"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "con talento",
+      "palabras": [
+        {
+          "de": "begabt",
+          "es": "dotado"
+        },
+        {
+          "de": "talentiert",
+          "es": "talentoso"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "constantemente",
+      "palabras": [
+        {
+          "de": "ständig",
+          "es": "constantemente"
+        },
+        {
+          "de": "dauernd",
+          "es": "continuamente"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "admitir",
+      "palabras": [
+        {
+          "de": "zugeben",
+          "es": "admitir"
+        },
+        {
+          "de": "gestehen",
+          "es": "confesar"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "esconder",
+      "palabras": [
+        {
+          "de": "verstecken",
+          "es": "esconder"
+        },
+        {
+          "de": "verbergen",
+          "es": "ocultar"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "pausa",
+      "palabras": [
+        {
+          "de": "Auszeit",
+          "es": "descanso, desconexión"
+        },
+        {
+          "de": "Pause",
+          "es": "pausa"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "bastar",
+      "palabras": [
+        {
+          "de": "reichen",
+          "es": "bastar"
+        },
+        {
+          "de": "genügen",
+          "es": "ser suficiente"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "relacionar",
+      "palabras": [
+        {
+          "de": "verknüpfen",
+          "es": "vincular"
+        },
+        {
+          "de": "verbinden",
+          "es": "unir, conectar"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "observar",
+      "palabras": [
+        {
+          "de": "betrachten",
+          "es": "observar, examinar"
+        },
+        {
+          "de": "anschauen",
+          "es": "mirar"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "poder hacer algo",
+      "palabras": [
+        {
+          "de": "in der Lage sein",
+          "es": "ser capaz de"
+        },
+        {
+          "de": "fähig sein",
+          "es": "ser capaz"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "capacidad",
+      "palabras": [
+        {
+          "de": "Fähigkeit",
+          "es": "capacidad"
+        },
+        {
+          "de": "Können",
+          "es": "habilidad, saber hacer"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "costumbre",
+      "palabras": [
+        {
+          "de": "Gewohnheit",
+          "es": "costumbre"
+        },
+        {
+          "de": "Angewohnheit",
+          "es": "hábito (personal)"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "en forma",
+      "palabras": [
+        {
+          "de": "topfit",
+          "es": "en plena forma"
+        },
+        {
+          "de": "fit",
+          "es": "en forma"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "adaptarse",
+      "palabras": [
+        {
+          "de": "sich anpassen",
+          "es": "adaptarse"
+        },
+        {
+          "de": "sich gewöhnen",
+          "es": "acostumbrarse"
+        }
+      ]
+    },
+    {
+      "tipo": "sinonimos",
+      "significado": "planear",
+      "palabras": [
+        {
+          "de": "vorhaben",
+          "es": "tener previsto"
+        },
+        {
+          "de": "planen",
+          "es": "planear"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "hellwach",
+          "es": "totalmente despierto"
+        },
+        {
+          "de": "todmüde",
+          "es": "muerto de sueño"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "aufmachen",
+          "es": "abrir"
+        },
+        {
+          "de": "zumachen",
+          "es": "cerrar"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "regelmäßig",
+          "es": "regularmente"
+        },
+        {
+          "de": "unregelmäßig",
+          "es": "irregularmente"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "notwendig",
+          "es": "necesario"
+        },
+        {
+          "de": "unnötig",
+          "es": "innecesario"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "unabhängig von",
+          "es": "independiente de"
+        },
+        {
+          "de": "abhängig von",
+          "es": "dependiente de"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "übersichtlich",
+          "es": "bien organizado, claro"
+        },
+        {
+          "de": "unübersichtlich",
+          "es": "confuso, desordenado"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "einräumen",
+          "es": "colocar, guardar"
+        },
+        {
+          "de": "ausräumen",
+          "es": "vaciar, sacar"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "zugeben",
+          "es": "admitir"
+        },
+        {
+          "de": "leugnen",
+          "es": "negar"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "verbessern",
+          "es": "mejorar"
+        },
+        {
+          "de": "verschlechtern",
+          "es": "empeorar"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "Gefahr",
+          "es": "peligro"
+        },
+        {
+          "de": "Sicherheit",
+          "es": "seguridad"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "Angebot",
+          "es": "oferta"
+        },
+        {
+          "de": "Nachfrage",
+          "es": "demanda"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "Widerspruch",
+          "es": "objeción"
+        },
+        {
+          "de": "Zustimmung",
+          "es": "aprobación, acuerdo"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "begabt",
+          "es": "dotado"
+        },
+        {
+          "de": "unbegabt",
+          "es": "sin talento"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "außergewöhnlich",
+          "es": "extraordinario"
+        },
+        {
+          "de": "gewöhnlich",
+          "es": "corriente, normal"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "ernten",
+          "es": "cosechar"
+        },
+        {
+          "de": "säen",
+          "es": "sembrar"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "verstecken",
+          "es": "esconder"
+        },
+        {
+          "de": "zeigen",
+          "es": "mostrar"
+        }
+      ]
+    },
+    {
+      "tipo": "antonimos",
+      "palabras": [
+        {
+          "de": "sterben",
+          "es": "morir"
+        },
+        {
+          "de": "geboren werden",
+          "es": "nacer"
+        }
+      ]
+    }
+  ]
+}
