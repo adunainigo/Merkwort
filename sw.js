@@ -1,6 +1,6 @@
 // Service worker: "cache first" para todos los archivos de la app.
 // PARA PUBLICAR UNA ACTUALIZACIÓN: sube el número de versión de CACHE (v1 → v2 …).
-const CACHE = 'vokabeln-v2';
+const CACHE = 'vokabeln-v3';
 
 const ARCHIVOS = [
   './',
@@ -40,6 +40,7 @@ const ARCHIVOS = [
   'icons/apple-touch-icon.png',
   'data/vokabeln.json',
   'data/relaciones.json',
+  'data/B1.1_1.json',
 ];
 
 self.addEventListener('install', (ev) => {

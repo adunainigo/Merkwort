@@ -1,7 +1,7 @@
 // Arranque de la app y navegación entre pantallas.
 
 import { abrir, cargar, mem, guardarAjustes } from './db.js';
-import { cargaInicial, actualizarDatosIncluidos } from './import.js';
+import { cargaInicial, actualizarDatosIncluidos, cargarPaquetes } from './import.js';
 import { asegurarSemana } from './challenges.js';
 import { contextoRetos } from './history.js';
 import { h, s, $, vaciar, nav, toast } from './ui.js';
@@ -105,6 +105,8 @@ async function arrancar() {
     }
     const rev = await actualizarDatosIncluidos();
     if (rev.palabras) setTimeout(() => toast(`🗂️ Vocabulario reorganizado (${rev.palabras} palabras)`), 900);
+    const paq = await cargarPaquetes();
+    if (paq.paquetes) setTimeout(() => toast(`📚 Vocabulario nuevo: ${paq.palabras} palabras`), 1400);
     await asegurarSemana(contextoRetos);
     pintarPestanas();
     pintar();

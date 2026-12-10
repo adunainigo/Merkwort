@@ -128,6 +128,52 @@ export async function cargaInicial() {
   return r;
 }
 
+// ---------- Paquetes de vocabulario incluidos ----------
+
+/**
+ * Vocabulario extra que viene con la app (p. ej. el de una evaluación). Cada paquete se importa
+ * una sola vez, solo, al abrir la app tras actualizarla. Para añadir uno: súbelo a data/,
+ * añádelo aquí y a ARCHIVOS de sw.js, y sube CACHE.
+ */
+export const PAQUETES = ['data/B1.1_1.json'];
+
+/**
+ * Como `fusionar`, pero respeta las palabras editadas a mano: de ellas solo se suman las etiquetas
+ * del paquete (función pura). El progreso y el historial no se tocan nunca.
+ */
+export function fusionarPaquete(existentes, datos, ahora = Date.now()) {
+  const r = fusionar(existentes, datos, ahora);
+  r.guardar = r.guardar.map((p) => {
+    const previa = existentes.get(p.id);
+    if (!previa || !previa.editada) return p;
+    return { ...previa, etiquetas: [...new Set([...(previa.etiquetas || []), ...(p.etiquetas || [])])] };
+  });
+  return r;
+}
+
+/** Importa los paquetes incluidos que aún no se han cargado. Devuelve { palabras, paquetes }. */
+export async function cargarPaquetes() {
+  const out = { palabras: 0, paquetes: 0 };
+  if (!mem.ajustes.datosCargados) return out;
+  const hechos = new Set(mem.ajustes.paquetesCargados || []);
+  for (const ruta of PAQUETES) {
+    if (hechos.has(ruta)) continue;
+    try {
+      const datos = leerJSON(await (await fetch(ruta)).text());
+      const r = fusionarPaquete(mem.palabras, datos);
+      if (r.guardar.length) await guardarPalabras(r.guardar);
+      const rel = leerRelaciones(datos);
+      if (rel.lista.length) await guardarRelaciones(rel.lista);
+      hechos.add(ruta);
+      await guardarAjustes({ paquetesCargados: [...hechos] });
+      out.palabras += r.nuevas;
+      out.paquetes++;
+    } catch (e) { console.warn('No se pudo cargar el paquete ' + ruta, e); }
+  }
+  if (out.paquetes) await recalcularAgregados();
+  return out;
+}
+
 /** Campos que una nueva revisión del vocabulario incluido puede cambiar en las palabras ya instaladas. */
 export const CAMPOS_REVISION = ['tema', 'compleja'];
 

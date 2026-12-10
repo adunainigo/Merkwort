@@ -43,6 +43,8 @@ La app guarda todos sus archivos en una caché del teléfono, así que tras camb
 
 Si no subes el número de versión, el teléfono seguirá usando los archivos antiguos.
 
+**Vocabulario nuevo que se carga solo.** Para que una actualización traiga palabras nuevas (por ejemplo, el vocabulario de una evaluación), sube el archivo a `data/`, añade su ruta a `PAQUETES` en `js/import.js` y a `ARCHIVOS` en `sw.js`, y sube `CACHE`. Al recargar, la app lo importa una sola vez: añade las palabras nuevas y, en las que ya tenías, conserva el progreso (y en las editadas a mano solo suma las etiquetas). Ahora mismo incluye `data/B1.1_1.json` (etiqueta `B1.1_1`).
+
 ## 4. Formato JSON de importación
 
 En **Ajustes → Importar vocabulario** puedes importar desde un archivo, pegando el texto o desde una URL. El formato es el mismo que el de `data/vokabeln.json`:

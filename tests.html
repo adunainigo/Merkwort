@@ -25,7 +25,7 @@ import { generarRetos, aplicarEvento, PLANTILLAS } from './js/challenges.js';
 import { nivelDe, xpDeRespuesta, sumarDiaDeRacha, rachaVigente } from './js/stats.js';
 import * as DB from './js/db.js';
 import { registrarRespuesta, resumenGlobal, confusionesFrecuentes } from './js/history.js';
-import { aplicarRevision, leerRelaciones } from './js/import.js';
+import { aplicarRevision, leerRelaciones, fusionarPaquete, PAQUETES } from './js/import.js';
 import { estadosParaNivel, SIEMBRA } from './js/niveles.js';
 import { normalizarRelacion, clasesSinonimia, tableroSinonimos, tableroAntonimos } from './js/relaciones.js';
 
@@ -475,6 +475,24 @@ prueba('Revisión del vocabulario incluido: cambia tema y compleja, respeta edic
   const cambios = aplicarRevision(ex, leerJSON(jsonDe([{ ...FLOH, tema: 'Ocio, cultura y deporte', es: 'otro texto', compleja: true }, { de: 'gehen', es: 'ir', tipo: 'verbo', tema: 'Palabras útiles' }, { de: 'neu', es: 'nuevo', tipo: 'adjetivo', tema: 'Palabras útiles' }])));
   igual(cambios.length, 1);
   igual(cambios[0].tema, 'Ocio, cultura y deporte'); igual(cambios[0].compleja, true); igual(cambios[0].es, 'mercadillo', 'no cambia otros campos');
+});
+
+prueba('Un paquete incluido respeta las palabras editadas y solo les suma etiquetas', () => {
+  const ex = mapa(fusionar(new Map(), leerJSON(jsonDe([FLOH, { de: 'gehen', es: 'ir', tipo: 'verbo' }]))).guardar);
+  ex.set('gehen|-|verbo', { ...ex.get('gehen|-|verbo'), editada: 1, es: 'andar', etiquetas: ['mía'] });
+  const r = fusionarPaquete(ex, leerJSON(jsonDe([{ de: 'gehen', es: 'otro', tipo: 'verbo', etiquetas: ['B1.1_1'] }, { de: 'neu', es: 'nuevo', tipo: 'adjetivo', etiquetas: ['B1.1_1'] }])));
+  igual(r.nuevas, 1);
+  const g = r.guardar.find((p) => p.id === 'gehen|-|verbo');
+  igual(g.es, 'andar', 'no cambia el texto editado'); igual(g.etiquetas.join(','), 'mía,B1.1_1');
+});
+
+prueba('Los paquetes incluidos son válidos', async () => {
+  for (const ruta of PAQUETES) {
+    const datos = leerJSON(await (await fetch(ruta)).text());
+    const r = fusionar(new Map(), datos);
+    igual(r.errores.length, 0, ruta);
+    igual(leerRelaciones(datos).errores.length, 0, ruta);
+  }
 });
 
 // =====================================================================
